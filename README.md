@@ -2,6 +2,10 @@
 
 A dashboard UI overlay for [Open Source Point of Sale (OSPOS)](https://github.com/opensourcepos/opensourcepos). It replaces the default home tiles with a responsive sidebar dashboard, live OSPOS metrics, quick links, and a simple sales estimate.
 
+![Dashboard preview with demo data](dashboard-preview.png)
+
+The preview uses synthetic sample values; it does not show live store data.
+
 This repository contains only the customization overlay and its Docker Compose mount file. It does not contain the OSPOS application, a database dump, credentials, or payment-processing code.
 
 ## Features
