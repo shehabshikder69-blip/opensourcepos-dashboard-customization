@@ -1,0 +1,626 @@
+@font-face {
+    font-family: "OSPOSDashboardIcons";
+    src: url("../fonts/fontawesome-webfont.woff") format("woff");
+    font-style: normal;
+    font-weight: normal;
+}
+
+.ospos-dashboard .bi::before {
+    display: inline-block;
+    font-family: "OSPOSDashboardIcons";
+    font-style: normal;
+    font-weight: normal;
+}
+
+.ospos-dashboard .bi-shop::before {
+    content: "\f015";
+}
+
+.ospos-dashboard .bi-cash-register::before {
+    content: "\f07a";
+}
+
+.ospos-dashboard .bi-stars::before {
+    content: "\f005";
+}
+
+.ospos-dashboard .bi-clock-history::before {
+    content: "\f017";
+}
+
+.ospos-dashboard .bi-box-seam::before,
+.ospos-dashboard .bi-archive::before {
+    content: "\f187";
+}
+
+.ospos-dashboard .bi-grid-3x3-gap::before {
+    content: "\f00a";
+}
+
+.ospos-dashboard .bi-sliders::before {
+    content: "\f1de";
+}
+
+.ospos-dashboard .bi-people::before {
+    content: "\f0c0";
+}
+
+.ospos-dashboard .bi-person-badge::before {
+    content: "\f007";
+}
+
+.ospos-dashboard .bi-truck::before {
+    content: "\f0d1";
+}
+
+.ospos-dashboard .bi-chat-dots::before {
+    content: "\f086";
+}
+
+.ospos-dashboard .bi-box-arrow-in-down::before {
+    content: "\f090";
+}
+
+.ospos-dashboard .bi-cash-coin::before {
+    content: "\f0d6";
+}
+
+.ospos-dashboard .bi-wallet2::before {
+    content: "\f09d";
+}
+
+.ospos-dashboard .bi-gift::before {
+    content: "\f06b";
+}
+
+.ospos-dashboard .bi-bar-chart::before {
+    content: "\f080";
+}
+
+.ospos-dashboard .bi-gear::before {
+    content: "\f085";
+}
+
+.ospos-dashboard .bi-receipt::before {
+    content: "\f0f6";
+}
+
+.ospos-dashboard .bi-building::before {
+    content: "\f1ad";
+}
+
+.ospos-dashboard .bi-graph-up-arrow::before {
+    content: "\f080";
+}
+
+.ospos-dashboard .bi-lightbulb-fill::before {
+    content: "\f0eb";
+}
+
+.ospos-dashboard .bi-arrow-clockwise::before {
+    content: "\f021";
+}
+
+.ospos-dashboard .bi-box-arrow-right::before {
+    content: "\f08b";
+}
+
+body.ospos-dashboard-page {
+    display: block !important;
+    min-height: 100vh;
+    overflow-x: hidden;
+    background: #e9eef6;
+    color: #424a56;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body.ospos-dashboard-page > header,
+body.ospos-dashboard-page > nav {
+    display: none !important;
+}
+
+body.ospos-dashboard-page > main.container-lg {
+    width: 100%;
+    max-width: none;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0 !important;
+}
+
+.ospos-dashboard {
+    min-height: 100vh;
+}
+
+.ospos-sidebar {
+    position: fixed;
+    z-index: 20;
+    inset: 0 auto 0 0;
+    display: flex;
+    width: 235px;
+    flex-direction: column;
+    background: #e9eef6;
+    border-right: 1px solid #dce3ed;
+}
+
+.ospos-brand {
+    display: flex;
+    height: 86px;
+    flex: 0 0 86px;
+    align-items: center;
+    gap: 11px;
+    padding: 0 13px;
+    color: #6269eb;
+    font-size: 19px;
+    font-weight: 750;
+    text-decoration: none;
+}
+
+.ospos-brand-icon {
+    display: grid;
+    width: 34px;
+    height: 34px;
+    place-items: center;
+    border-radius: 9px;
+    background: #6269eb;
+    box-shadow: 3px 4px 8px #c4cce0, -2px -2px 6px #f7faff;
+    color: #fff;
+    font-size: 19px;
+}
+
+.ospos-sidebar-nav {
+    flex: 1;
+    overflow-y: auto;
+    padding: 2px 12px 12px;
+    scrollbar-width: thin;
+    scrollbar-color: #cbd4e1 transparent;
+}
+
+.ospos-nav-group {
+    margin: 9px 0 17px;
+}
+
+.ospos-nav-group h2 {
+    margin: 0 0 5px;
+    padding: 0 0 0 1px;
+    color: #a1aebd;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.ospos-nav-link {
+    display: flex;
+    min-height: 37px;
+    align-items: center;
+    gap: 11px;
+    padding: 6px 6px;
+    border-radius: 9px;
+    color: #606a75;
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 140ms ease, color 140ms ease, transform 140ms ease;
+}
+
+.ospos-nav-link i {
+    width: 17px;
+    color: #778492;
+    font-size: 15px;
+    text-align: center;
+}
+
+.ospos-nav-link:hover,
+.ospos-nav-link:focus-visible {
+    background: #e1e7f0;
+    color: #5963e8;
+    transform: translateX(2px);
+}
+
+.ospos-nav-link:hover i,
+.ospos-nav-link:focus-visible i {
+    color: #6269eb;
+}
+
+.ospos-sidebar-account {
+    display: flex;
+    min-height: 76px;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 9px;
+    border-top: 1px solid #dce3ed;
+}
+
+.ospos-account-button {
+    display: flex;
+    min-width: 0;
+    flex: 1;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    text-align: left;
+    text-decoration: none;
+}
+
+.ospos-avatar {
+    display: grid;
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    place-items: center;
+    border-radius: 50%;
+    background: #dce3fa;
+    color: #6870e8;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.ospos-account-name {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    line-height: 1.35;
+}
+
+.ospos-account-name strong,
+.ospos-account-name small {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ospos-account-name strong {
+    color: #53606c;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.ospos-account-name small {
+    color: #818d9a;
+    font-size: 10px;
+}
+
+.ospos-logout {
+    display: grid;
+    width: 28px;
+    height: 32px;
+    flex: 0 0 28px;
+    place-items: center;
+    border-radius: 8px;
+    border: 0;
+    background: transparent;
+    color: #f27b65;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.ospos-logout:hover {
+    background: #f8e6e2;
+    color: #d75c48;
+}
+
+.ospos-dashboard-main {
+    width: calc(100% - 235px);
+    min-height: 100vh;
+    margin-left: 235px;
+    padding: 39px 16px 42px;
+}
+
+.ospos-dashboard-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 0 28px;
+}
+
+.ospos-dashboard-topbar p {
+    margin: 0 0 2px;
+    color: #a3afbd;
+    font-size: 12px;
+}
+
+.ospos-dashboard-topbar h1 {
+    margin: 0;
+    color: #45505d;
+    font-size: 17px;
+    font-weight: 650;
+}
+
+.ospos-refresh {
+    display: grid;
+    width: 34px;
+    height: 34px;
+    place-items: center;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    color: #738090;
+    font-size: 18px;
+}
+
+.ospos-refresh:hover {
+    background: #e0e7f1;
+    color: #6269eb;
+}
+
+.ospos-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.ospos-stat-card,
+.ospos-forecast-card,
+.ospos-action-card {
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    background: #e9eef6;
+    box-shadow: 7px 8px 14px #c9d2df, -6px -6px 13px #f8fbff;
+}
+
+.ospos-stat-card {
+    display: flex;
+    min-height: 116px;
+    flex-direction: column;
+    justify-content: center;
+    padding: 17px 19px;
+    border-radius: 20px;
+}
+
+.ospos-stat-card > i {
+    margin-bottom: 7px;
+    font-size: 19px;
+}
+
+.ospos-stat-card strong {
+    color: #6269eb;
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.ospos-stat-card span {
+    margin-top: 5px;
+    color: #818c98;
+    font-size: 11px;
+}
+
+.ospos-tone-green {
+    color: #1bb99a;
+}
+
+.ospos-tone-purple {
+    color: #6975f5;
+}
+
+.ospos-tone-orange {
+    color: #ff864f;
+}
+
+.ospos-tone-blue {
+    color: #69b4f4;
+}
+
+.ospos-forecast-card {
+    display: flex;
+    min-height: 126px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 21px;
+    padding: 16px 17px;
+    border-radius: 20px;
+}
+
+.ospos-forecast-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.ospos-forecast-heading > i {
+    margin-top: 2px;
+    color: #7669e9;
+    font-size: 16px;
+}
+
+.ospos-forecast-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.ospos-forecast-title h2 {
+    margin: 0;
+    color: #7065e8;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.ospos-forecast-title span {
+    padding: 2px 7px;
+    border-radius: 5px;
+    background: #f3edda;
+    color: #c39b45;
+    font-size: 9px;
+}
+
+.ospos-forecast-heading p {
+    margin: 3px 0 0;
+    color: #84909d;
+    font-size: 10px;
+}
+
+.ospos-forecast-days {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(48px, 1fr));
+    gap: 7px;
+    max-width: 380px;
+}
+
+.ospos-forecast-day {
+    display: flex;
+    min-height: 44px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #e2e8f2;
+    color: #8a96a5;
+    font-size: 9px;
+}
+
+.ospos-forecast-day strong {
+    margin-top: 2px;
+    color: #7469e9;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.ospos-quick-actions {
+    margin-top: 23px;
+}
+
+.ospos-quick-actions > h2 {
+    margin: 0 0 12px;
+    color: #434d58;
+    font-size: 18px;
+    font-weight: 650;
+}
+
+.ospos-action-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(108px, 130px));
+    gap: 12px;
+}
+
+.ospos-action-card {
+    display: flex;
+    min-height: 83px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 10px;
+    border-radius: 19px;
+    color: #586370;
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 140ms ease, box-shadow 140ms ease, color 140ms ease;
+}
+
+.ospos-action-card i {
+    color: #6870ee;
+    font-size: 21px;
+}
+
+.ospos-action-card:hover,
+.ospos-action-card:focus-visible {
+    color: #5861dc;
+    box-shadow: 4px 5px 9px #c9d2df, -4px -4px 9px #f8fbff;
+    transform: translateY(-2px);
+}
+
+.ospos-dashboard-page .modal {
+    z-index: 1080;
+}
+
+@media (max-width: 900px) {
+    .ospos-dashboard-main {
+        padding-right: 13px;
+        padding-left: 13px;
+    }
+
+    .ospos-stat-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ospos-action-grid {
+        grid-template-columns: repeat(4, minmax(96px, 1fr));
+    }
+}
+
+@media (max-width: 620px) {
+    .ospos-sidebar {
+        width: 66px;
+    }
+
+    .ospos-brand {
+        justify-content: center;
+        padding: 0;
+    }
+
+    .ospos-brand > span:last-child,
+    .ospos-nav-group h2,
+    .ospos-nav-link span,
+    .ospos-account-name,
+    .ospos-logout {
+        display: none;
+    }
+
+    .ospos-sidebar-nav {
+        padding-right: 8px;
+        padding-left: 8px;
+    }
+
+    .ospos-nav-group {
+        margin-top: 13px;
+    }
+
+    .ospos-nav-link {
+        justify-content: center;
+        padding: 9px 0;
+    }
+
+    .ospos-nav-link i {
+        font-size: 17px;
+    }
+
+    .ospos-sidebar-account {
+        justify-content: center;
+        padding: 8px 0;
+    }
+
+    .ospos-account-button {
+        flex: 0 0 auto;
+        justify-content: center;
+    }
+
+    .ospos-dashboard-main {
+        width: calc(100% - 66px);
+        margin-left: 66px;
+        padding: 24px 12px 32px;
+    }
+
+    .ospos-stat-grid {
+        gap: 10px;
+    }
+
+    .ospos-stat-card {
+        min-height: 100px;
+        padding: 13px;
+        border-radius: 16px;
+    }
+
+    .ospos-stat-card strong {
+        font-size: 20px;
+    }
+
+    .ospos-forecast-card {
+        padding: 14px 12px;
+    }
+
+    .ospos-forecast-days {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 4px;
+        max-width: none;
+    }
+
+    .ospos-action-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
