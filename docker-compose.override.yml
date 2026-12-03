@@ -1,0 +1,8 @@
+services:
+    ospos:
+        volumes:
+            - ./opensourcepos-dashboard-customization/overlay/app/Controllers/Home.php:/app/app/Controllers/Home.php:ro
+            - ./opensourcepos-dashboard-customization/overlay/app/Views/home/home.php:/app/app/Views/home/home.php:ro
+            - ./opensourcepos-dashboard-customization/overlay/app/Views/home/modules.php:/app/app/Views/home/modules.php:ro
+            - ./opensourcepos-dashboard-customization/overlay/app/Views/partial/header.php:/app/app/Views/partial/header.php:ro
+            - ./opensourcepos-dashboard-customization/overlay/public/css/dashboard.css:/app/public/css/dashboard.css:ro
